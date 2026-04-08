@@ -102,7 +102,7 @@ src/
 
 ## 🤝 Contributing
 
-This project is developed by the Lesedi (Engineering & Innovation Lab) team. Contributions are welcome!
+This project is developed by Lesedi Pila. Contributions are welcome!
 
 ### Development Guidelines
 1. Use TypeScript for all new code
